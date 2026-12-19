@@ -9,8 +9,9 @@ export default function App() {
     <div className="app-shell">
       <header className="site-header">
         <NavLink to="/" className="brand">
-          Citizenship 2025
+          Citizenship 2026-2027
           <span>English + 简体中文</span>
+	  <span> Developed by: Long Nguyen </span>
         </NavLink>
 
         <nav>
@@ -19,7 +20,7 @@ export default function App() {
           <NavLink to="/english-skills">English Skills / 英语技能</NavLink>
         </nav>
       </header>
-
+      
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -48,6 +49,7 @@ export default function App() {
             Official USCIS study materials / USCIS 官方学习资料
           </a>
         </p>
+        <p> Developed by: Long Nguyen </p>
       </footer>
     </div>
   );

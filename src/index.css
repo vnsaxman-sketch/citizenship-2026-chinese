@@ -58,7 +58,7 @@ main {
 }
 
 .brand {
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   font-weight: 800;
 }
 
@@ -66,7 +66,7 @@ main {
   display: block;
   margin-top: 3px;
   color: #55708f;
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   font-weight: 600;
 }
 
@@ -93,7 +93,7 @@ main {
 }
 
 .hero {
-  padding: 64px;
+  padding: 54px;
   border-radius: 28px;
   color: #fff;
   background: linear-gradient(135deg, #123a63, #176b50);
@@ -195,7 +195,7 @@ h1 {
 }
 
 .notice {
-  margin-top: 32px;
+  margin-top: 18px;
   padding: 16px;
   border-left: 4px solid #d6f67b;
   border-radius: 8px;
@@ -209,7 +209,7 @@ h1 {
   align-items: flex-start;
   justify-content: space-between;
   gap: 18px;
-  margin-bottom: 22px;
+  margin-bottom: 18px;
 }
 
 .page-heading h1 {

@@ -6,8 +6,8 @@ export default function HomePage() {
       <p className="eyebrow">Independent bilingual study aid / 独立双语学习工具</p>
 
       <h1>
-        U.S. Citizenship 2026 Practice
-        <span>2026 美国入籍考试练习</span>
+        U.S. Citizenship 2026-2027 Practice
+        <span>2026-2027 美国入籍考试练习</span>
       </h1>
 
       <p className="hero-text">
@@ -40,11 +40,6 @@ export default function HomePage() {
           本独立学习工具不提供法律建议，也不隶属于、未获 USCIS
           认可或批准。请在 USCIS.gov 核实最新信息。
         </span>
-        <br />
-	<br />
-	<p>
-	  Developed by Long Nguyen
-	</p>
       </aside>
     </section>
   );
